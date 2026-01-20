@@ -1,5 +1,5 @@
 .venv
 .env
-models/.gitkeep
-logs/.gitkeep
-training_data/.gitkeep
+models/
+logs/
+training_data/
